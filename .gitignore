@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+*.egg-info/
+
+# 凭证
+.env
+*.env
+
+# 测试输出
+result.json
+test_output/
+*.tmp
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
