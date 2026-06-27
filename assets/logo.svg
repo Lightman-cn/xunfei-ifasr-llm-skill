@@ -1,0 +1,362 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!--
+    Talent-Hunter 龙虾侦探 logo — 复刻 v3
+    修正:触角上扬 / 西装盖到脚 / 大螯姿态 / 头部比例
+  -->
+  <defs>
+    <!-- 背景:深海军蓝 -->
+    <radialGradient id="bg" cx="50%" cy="35%" r="80%">
+      <stop offset="0%" stop-color="#1f2f54"/>
+      <stop offset="100%" stop-color="#0a1428"/>
+    </radialGradient>
+
+    <!-- 龙虾头主体 -->
+    <radialGradient id="lobsterBody" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#2c2c34"/>
+      <stop offset="55%" stop-color="#14141a"/>
+      <stop offset="100%" stop-color="#000"/>
+    </radialGradient>
+
+    <!-- 龙虾头光泽(顶部) -->
+    <linearGradient id="lobsterShine" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#5a5a72" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#5a5a72" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- 金色 -->
+    <linearGradient id="gold" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fae07a"/>
+      <stop offset="50%" stop-color="#d4a437"/>
+      <stop offset="100%" stop-color="#9b7220"/>
+    </linearGradient>
+
+    <!-- 西装亮蓝 -->
+    <linearGradient id="suit" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#3e5d9e"/>
+      <stop offset="55%" stop-color="#26427a"/>
+      <stop offset="100%" stop-color="#0f2150"/>
+    </linearGradient>
+
+    <linearGradient id="suitLight" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4a6cb0"/>
+      <stop offset="100%" stop-color="#2a4373"/>
+    </linearGradient>
+
+    <linearGradient id="shirt" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#d4dae3"/>
+    </linearGradient>
+
+    <radialGradient id="lens" cx="32%" cy="28%" r="70%">
+      <stop offset="0%" stop-color="#bfe4ff" stop-opacity="0.95"/>
+      <stop offset="60%" stop-color="#5090c0" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#1a3850" stop-opacity="0.4"/>
+    </radialGradient>
+
+    <radialGradient id="eyeGlow" cx="30%" cy="30%" r="50%">
+      <stop offset="0%" stop-color="#fff"/>
+      <stop offset="50%" stop-color="#fff" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="sparkle" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fff" stop-opacity="1"/>
+      <stop offset="40%" stop-color="#f5d472" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#f5d472" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="redTrim" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#e83a4f"/>
+      <stop offset="100%" stop-color="#a01432"/>
+    </linearGradient>
+  </defs>
+
+  <!-- 深色背景 -->
+  <rect width="512" height="512" fill="url(#bg)" rx="80"/>
+
+  <!-- ============ 背景装饰 ============ -->
+  <circle cx="380" cy="120" r="22" fill="url(#sparkle)" opacity="0.5"/>
+  <circle cx="100" cy="340" r="28" fill="url(#sparkle)" opacity="0.4"/>
+  <circle cx="420" cy="380" r="18" fill="url(#sparkle)" opacity="0.4"/>
+  <circle cx="120" cy="120" r="3" fill="#f5d472" opacity="0.8"/>
+  <circle cx="80" cy="180" r="2" fill="#f5d472" opacity="0.6"/>
+  <circle cx="440" cy="220" r="2.5" fill="#f5d472" opacity="0.7"/>
+  <circle cx="460" cy="160" r="2" fill="#f5d472" opacity="0.6"/>
+  <path d="M 60 250 L 80 245 L 78 252 L 58 257 Z" fill="#3a5a8c" opacity="0.85"/>
+  <path d="M 440 280 L 460 275 L 458 282 L 438 287 Z" fill="#3a5a8c" opacity="0.85"/>
+  <path d="M 50 410 L 70 405 L 68 412 L 48 417 Z" fill="#3a5a8c" opacity="0.85"/>
+  <path d="M 420 460 L 440 455 L 438 462 L 418 467 Z" fill="#3a5a8c" opacity="0.85"/>
+  <g transform="translate(85 230)">
+    <path d="M 0 -8 L 2 -2 L 8 0 L 2 2 L 0 8 L -2 2 L -8 0 L -2 -2 Z" fill="#f5d472"/>
+  </g>
+  <g transform="translate(425 230)">
+    <path d="M 0 -8 L 2 -2 L 8 0 L 2 2 L 0 8 L -2 2 L -8 0 L -2 -2 Z" fill="#f5d472"/>
+  </g>
+
+  <!-- ============ 西装(身体) — 长到画面底部 ============ -->
+  <path d="M 135 512
+           L 135 370
+           Q 135 325 168 310
+           L 200 298
+           Q 256 285 312 298
+           L 344 310
+           Q 377 325 377 370
+           L 377 512 Z"
+        fill="url(#suit)" stroke="#0a1428" stroke-width="3"/>
+
+  <!-- 衬衫领口 V 区 -->
+  <path d="M 200 298
+           L 256 355
+           L 312 298
+           L 307 288
+           L 256 340
+           L 205 288 Z"
+        fill="url(#shirt)" stroke="#a8b0bc" stroke-width="1.5"/>
+
+  <path d="M 200 298 L 256 355 L 312 298"
+        fill="none" stroke="#e8ebf0" stroke-width="1.5" opacity="0.6"/>
+
+  <!-- 领带 -->
+  <path d="M 246 305
+           L 256 315
+           L 266 305
+           L 273 378
+           L 256 422
+           L 239 378 Z"
+        fill="#0d1a35" stroke="#000" stroke-width="1.5"/>
+  <rect x="252" y="320" width="8" height="85" fill="url(#redTrim)" opacity="0.55"/>
+
+  <!-- 西装翻领 — 左 -->
+  <path d="M 200 298
+           L 165 325
+           L 175 405
+           L 226 388
+           L 232 312 Z"
+        fill="url(#suitLight)" stroke="#0a1428" stroke-width="2.5"/>
+
+  <!-- 西装翻领 — 右 -->
+  <path d="M 312 298
+           L 347 325
+           L 337 405
+           L 286 388
+           L 280 312 Z"
+        fill="url(#suitLight)" stroke="#0a1428" stroke-width="2.5"/>
+
+  <!-- 翻领金色描边 -->
+  <path d="M 200 298 L 175 405" fill="none" stroke="url(#gold)" stroke-width="3"/>
+  <path d="M 232 312 L 226 388" fill="none" stroke="url(#gold)" stroke-width="2"/>
+  <path d="M 312 298 L 337 405" fill="none" stroke="url(#gold)" stroke-width="3"/>
+  <path d="M 280 312 L 286 388" fill="none" stroke="url(#gold)" stroke-width="2"/>
+
+  <!-- 西装扣子 -->
+  <circle cx="256" cy="425" r="6" fill="url(#gold)" stroke="#7a5a18" stroke-width="1"/>
+  <circle cx="254" cy="423" r="1.8" fill="#fff" opacity="0.8"/>
+  <circle cx="256" cy="465" r="6" fill="url(#gold)" stroke="#7a5a18" stroke-width="1"/>
+  <circle cx="254" cy="463" r="1.8" fill="#fff" opacity="0.8"/>
+
+  <!-- 左胸口袋 + 徽章 -->
+  <g>
+    <rect x="285" y="370" width="50" height="42" rx="3" fill="none" stroke="#0a1428" stroke-width="2"/>
+    <path d="M 295 375
+             L 325 375
+             L 325 393
+             Q 325 407 310 415
+             Q 295 407 295 393 Z"
+          fill="url(#gold)" stroke="#7a5a18" stroke-width="1.5"/>
+    <text x="310" y="387" font-family="Arial Black, Arial, sans-serif" font-size="6.5" font-weight="900"
+          fill="#1a2f56" text-anchor="middle">Talent</text>
+    <text x="310" y="396" font-family="Arial Black, Arial, sans-serif" font-size="6.5" font-weight="900"
+          fill="#1a2f56" text-anchor="middle">Hunter</text>
+    <path d="M 310 401
+             L 311 404
+             L 314 404
+             L 311.5 406
+             L 312.5 409
+             L 310 407.5
+             L 307.5 409
+             L 308.5 406
+             L 306 404
+             L 309 404 Z"
+          fill="#1a2f56"/>
+  </g>
+
+  <!-- 西装肩部线条 -->
+  <path d="M 135 370 Q 168 355 200 360" fill="none" stroke="#0a1428" stroke-width="2" opacity="0.7"/>
+  <path d="M 377 370 Q 344 355 312 360" fill="none" stroke="#0a1428" stroke-width="2" opacity="0.7"/>
+
+  <!-- ============ 左大螯(持放大镜,画面左侧前方) ============ -->
+  <g>
+    <!-- 螯臂(从左肩伸出,弯向画面外) -->
+    <path d="M 175 320
+             Q 140 305 110 280
+             Q 88 260 80 240
+             Q 78 230 88 226
+             Q 100 228 108 248
+             L 120 270
+             Q 138 290 165 305 Z"
+          fill="url(#lobsterBody)" stroke="#000" stroke-width="2.5"/>
+
+    <!-- 上钳(朝画面左上方) -->
+    <path d="M 88 240
+             Q 60 215 48 175
+             Q 45 158 60 152
+             Q 76 154 86 172
+             L 94 195
+             Q 100 218 100 238 Z"
+          fill="url(#lobsterBody)" stroke="#000" stroke-width="2.5"/>
+
+    <!-- 下钳(朝画面左下方) -->
+    <path d="M 88 240
+             Q 65 260 55 300
+             Q 52 318 68 324
+             Q 84 322 90 306
+             L 95 286
+             Q 100 263 100 240 Z"
+          fill="url(#lobsterBody)" stroke="#000" stroke-width="2.5"/>
+
+    <path d="M 88 240 Q 95 230 100 240 Q 95 250 88 240 Z" fill="#000" opacity="0.5"/>
+
+    <path d="M 60 152 Q 48 150 48 175" fill="none" stroke="url(#gold)" stroke-width="2.5"/>
+    <path d="M 68 324 Q 65 316 55 300" fill="none" stroke="url(#gold)" stroke-width="2.5"/>
+
+    <!-- 放大镜柄(从钳口到镜片) -->
+    <line x1="58" y1="160" x2="118" y2="100" stroke="#2a2a35" stroke-width="10" stroke-linecap="round"/>
+    <line x1="58" y1="160" x2="118" y2="100" stroke="#5a5a70" stroke-width="3" stroke-linecap="round" opacity="0.5"/>
+
+    <!-- 放大镜框 -->
+    <circle cx="106" cy="78" r="46" fill="none" stroke="url(#gold)" stroke-width="10"/>
+    <circle cx="106" cy="78" r="46" fill="none" stroke="#7a5a18" stroke-width="2" opacity="0.5"/>
+    <circle cx="106" cy="78" r="42" fill="none" stroke="#fae07a" stroke-width="1.5" opacity="0.7"/>
+    <circle cx="106" cy="78" r="40" fill="url(#lens)"/>
+    <ellipse cx="90" cy="60" rx="14" ry="9" fill="#fff" opacity="0.55" transform="rotate(-30 90 60)"/>
+    <ellipse cx="86" cy="55" rx="4" ry="3" fill="#fff" opacity="0.9" transform="rotate(-30 86 55)"/>
+  </g>
+
+  <!-- ============ 右大螯(高举张开,画面右上方) ============ -->
+  <g>
+    <!-- 螯臂 -->
+    <path d="M 337 320
+             Q 372 305 402 280
+             Q 424 260 432 240
+             Q 434 230 424 226
+             Q 412 228 404 248
+             L 392 270
+             Q 374 290 347 305 Z"
+          fill="url(#lobsterBody)" stroke="#000" stroke-width="2.5"/>
+
+    <!-- 上钳(朝画面右上方) -->
+    <path d="M 424 240
+             Q 452 215 464 175
+             Q 467 158 452 152
+             Q 436 154 426 172
+             L 418 195
+             Q 412 218 412 238 Z"
+          fill="url(#lobsterBody)" stroke="#000" stroke-width="2.5"/>
+
+    <!-- 下钳(朝画面右下方) -->
+    <path d="M 424 240
+             Q 447 260 457 300
+             Q 460 318 444 324
+             Q 428 322 422 306
+             L 417 286
+             Q 412 263 412 240 Z"
+          fill="url(#lobsterBody)" stroke="#000" stroke-width="2.5"/>
+
+    <path d="M 424 240 Q 417 230 412 240 Q 417 250 424 240 Z" fill="#000" opacity="0.5"/>
+
+    <path d="M 452 152 Q 464 150 464 175" fill="none" stroke="url(#gold)" stroke-width="2.5"/>
+    <path d="M 444 324 Q 447 316 457 300" fill="none" stroke="url(#gold)" stroke-width="2.5"/>
+  </g>
+
+  <!-- ============ 龙虾头 ============ -->
+  <g>
+    <ellipse cx="256" cy="195" rx="78" ry="70" fill="url(#lobsterBody)" stroke="#000" stroke-width="3"/>
+
+    <!-- 头部光泽 -->
+    <ellipse cx="240" cy="150" rx="40" ry="15" fill="url(#lobsterShine)"/>
+
+    <!-- 头顶尖刺 -->
+    <path d="M 256 128
+             L 246 138
+             L 252 148
+             L 256 140
+             L 260 148
+             L 266 138 Z"
+          fill="url(#lobsterBody)" stroke="#000" stroke-width="1.8"/>
+
+    <!-- 左触角(从头顶向左上方高高扬起,长曲线,末端尖) -->
+    <path d="M 215 145
+             Q 200 100 175 60
+             Q 155 30 145 18
+             Q 138 10 135 14"
+          fill="none" stroke="#000" stroke-width="6" stroke-linecap="round"/>
+    <path d="M 215 145 Q 200 100 175 60 Q 155 30 145 18"
+          fill="none" stroke="#3a3a45" stroke-width="2" stroke-linecap="round" opacity="0.6"/>
+
+    <!-- 右触角(对称) -->
+    <path d="M 297 145
+             Q 312 100 337 60
+             Q 357 30 367 18
+             Q 374 10 377 14"
+          fill="none" stroke="#000" stroke-width="6" stroke-linecap="round"/>
+    <path d="M 297 145 Q 312 100 337 60 Q 357 30 367 18"
+          fill="none" stroke="#3a3a45" stroke-width="2" stroke-linecap="round" opacity="0.6"/>
+
+    <!-- 眼柄 -->
+    <ellipse cx="220" cy="160" rx="10" ry="14" fill="url(#lobsterBody)" stroke="#000" stroke-width="2"/>
+    <ellipse cx="292" cy="160" rx="10" ry="14" fill="url(#lobsterBody)" stroke="#000" stroke-width="2"/>
+
+    <!-- 眼睛光晕 -->
+    <circle cx="220" cy="160" r="12" fill="url(#eyeGlow)" opacity="0.5"/>
+    <circle cx="292" cy="160" r="12" fill="url(#eyeGlow)" opacity="0.5"/>
+
+    <!-- 眼睛白底 -->
+    <circle cx="220" cy="160" r="9" fill="#fff" stroke="#000" stroke-width="1.5"/>
+    <circle cx="292" cy="160" r="9" fill="#fff" stroke="#000" stroke-width="1.5"/>
+
+    <!-- 黑瞳 -->
+    <circle cx="220" cy="160" r="5.5" fill="#000"/>
+    <circle cx="292" cy="160" r="5.5" fill="#000"/>
+
+    <!-- 瞳仁高光 -->
+    <circle cx="218" cy="158" r="2.2" fill="#fff"/>
+    <circle cx="290" cy="158" r="2.2" fill="#fff"/>
+    <circle cx="222" cy="162" r="0.8" fill="#fff" opacity="0.7"/>
+    <circle cx="294" cy="162" r="0.8" fill="#fff" opacity="0.7"/>
+
+    <!-- 嘴 -->
+    <path d="M 198 208
+             Q 220 250 256 252
+             Q 292 250 314 208
+             Q 300 235 256 240
+             Q 212 235 198 208 Z"
+          fill="#000" stroke="#000" stroke-width="1"/>
+
+    <!-- 红舌头 -->
+    <path d="M 218 220
+             Q 240 245 256 248
+             Q 272 245 294 220
+             Q 282 238 256 242
+             Q 230 238 218 220 Z"
+          fill="#c91432"/>
+
+    <!-- 牙齿 -->
+    <path d="M 230 210 L 234 232 L 238 210 Z" fill="#fff"/>
+    <path d="M 244 212 L 248 240 L 252 212 Z" fill="#fff"/>
+    <path d="M 260 212 L 264 240 L 268 212 Z" fill="#fff"/>
+    <path d="M 274 210 L 278 232 L 282 210 Z" fill="#fff"/>
+
+    <!-- 头部金色条纹(两道竖弧) -->
+    <path d="M 248 130 Q 244 175 248 220 Q 245 175 248 130 Z" fill="url(#gold)" opacity="0.95"/>
+    <path d="M 264 130 Q 268 175 264 220 Q 267 175 264 130 Z" fill="url(#gold)" opacity="0.95"/>
+    <path d="M 248 130 Q 244 175 248 220" fill="none" stroke="#7a5a18" stroke-width="0.6"/>
+    <path d="M 264 130 Q 268 175 264 220" fill="none" stroke="#7a5a18" stroke-width="0.6"/>
+
+    <!-- 头部分隔线 -->
+    <path d="M 192 178 Q 256 220 320 178" fill="none" stroke="#000" stroke-width="1" opacity="0.5"/>
+
+    <!-- 头部高光 -->
+    <ellipse cx="238" cy="145" rx="22" ry="8" fill="#fff" opacity="0.18"/>
+  </g>
+</svg>

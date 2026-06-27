@@ -1,10 +1,27 @@
-# xunfei-ifasr-llm-skill
+<p align="center">
+  <img src="assets/logo-readme.png" alt="Talent-Hunter Logo" width="180"/>
+</p>
 
-**让 Claude Code / Cursor / 任意 agent 5 分钟接入讯飞录音文件转写大模型能力(Ifasr_llm)。**
+<h1 align="center">xunfei-ifasr-llm-skill</h1>
 
-零配置、零依赖、零凭证入库 — 加载即用,自动处理鉴权签名、上传、轮询、文本提取全链路。
+<p align="center">
+  <strong>让 Claude Code / Cursor / 任意 agent 5 分钟接入讯飞录音文件转写大模型能力(Ifasr_llm)</strong>
+</p>
 
-支持 `mp3 / m4a / wav / aac / flac / ogg / amr / opus / pcm` 等所有讯飞支持的音频格式,自动识别方言、含时间戳。
+<p align="center">
+  零配置、零依赖、零凭证入库 — 加载即用,自动处理鉴权签名、上传、轮询、文本提取全链路。
+</p>
+
+<p align="center">
+  支持 <code>mp3 / m4a / wav / aac / flac / ogg / amr / opus / pcm</code> 等所有讯飞支持的音频格式,自动识别方言、含时间戳。
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="License"/>
+  <img src="https://img.shields.io/badge/python-3.7%2B-blue.svg" alt="Python"/>
+  <img src="https://img.shields.io/badge/release-v0.1.0-green.svg" alt="Release"/>
+  <img src="https://img.shields.io/badge/dependencies-zero-brightgreen.svg" alt="Deps"/>
+</p>
 
 ---
 
@@ -247,6 +264,26 @@ orderResult (JSON 字符串)
 - **依赖**:
   - `mutagen`(推荐,用于读取 mp3/m4a/aac/flac 等多格式时长)— `pip install mutagen`
   - 如果不装 mutagen,只能处理 wav 文件(wave 模块 fallback)
+
+---
+
+## 资源文件
+
+`assets/` 目录里是这个项目用到的 logo 资源:
+
+| 文件 | 尺寸 | 用途 |
+|---|---|---|
+| `logo.svg` | 矢量 | **主 logo,推荐使用**(可任意缩放) |
+| `logo-1024.png` | 1024×1024 | 高清 PNG,适合大屏展示 |
+| `logo-512.png` | 512×512 | 标清 PNG,通用 |
+| `logo-256.png` | 256×256 | 缩略图 |
+| `logo-128.png` | 128×128 | 头像/favicon |
+| `logo-readme.png` | 200×200 | README 顶部嵌入 |
+| `social-preview.png` | 1280×640 | GitHub 仓库 social preview |
+
+**logo 角色**:龙虾侦探 "Talent-Hunter" — 黑色龙虾头 + 蓝色西装 + 金边放大镜,代表"用放大镜(精密识别)去发现人才(语音转写)"。
+
+如需更换 logo,直接替换 `assets/` 下文件并更新 README 顶部引用即可。
 
 ---
 
